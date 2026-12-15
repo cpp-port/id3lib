@@ -710,10 +710,7 @@
 				"LIBRARY_SEARCH_PATHS[sdk=macosx*]" = (
 					"$(WorkspaceDir)/../operating_system/$(CONFIGURATION)/library",
 				);
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(WorkspaceDir)/../operating_system/storage-$(PLATFORM_MODIFIER)/$(CONFIGURATION)/library",
-				);
+
 				ONLY_ACTIVE_ARCH = YES;
 				OTHER_LDFLAGS = "-all_load";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -723,6 +720,7 @@
 				STRINGS_FILE_OUTPUT_ENCODING = "UTF-8";
 				STRIP_INSTALLED_PRODUCT = NO;
 				SYSTEM_HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(PROJECT_DIR)/include",
 					"$(WorkspaceDir)/source/port/include/operating_system/$(PLATFORM_MODIFIER)",
 				);
@@ -828,10 +826,7 @@
 				"LIBRARY_SEARCH_PATHS[sdk=macosx*]" = (
 					"$(WorkspaceDir)/../operating_system/$(CONFIGURATION)/library",
 				);
-				LIBRARY_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(WorkspaceDir)/../operating_system/storage-$(PLATFORM_MODIFIER)/$(CONFIGURATION)/library",
-				);
+
 				OTHER_LDFLAGS = "-all_load";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				RUN_CLANG_STATIC_ANALYZER = NO;
@@ -839,6 +834,7 @@
 				SKIP_INSTALL = YES;
 				STRINGS_FILE_OUTPUT_ENCODING = "UTF-8";
 				SYSTEM_HEADER_SEARCH_PATHS = (
+					"$(inherited)",
 					"$(PROJECT_DIR)/include",
 					"$(WorkspaceDir)/source/port/include/operating_system/$(PLATFORM_MODIFIER)",
 				);
